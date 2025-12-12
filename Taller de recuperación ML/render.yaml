@@ -1,0 +1,9 @@
+services:
+  - type: worker
+    name: world-cup-ml
+    runtime: python
+    plan: free
+    env: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python Taller/taller_world_cup_ml.py"
+    autoDeploy: true
